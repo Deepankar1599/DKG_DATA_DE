@@ -1,0 +1,15 @@
+# config:send_anonymous_usage_stats: False #}
+
+dbt_tutorial_dev:
+  
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      host: dbc-0de9192d-83be.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/14840cf39f14531c
+      token: dapi1f5d11269b7a04efc7952cd132ff31ed
+      catalog: dbt_tutorial_dev
+      schema: default
+      threads: 1
+
